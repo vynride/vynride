@@ -1,0 +1,183 @@
+{
+  "output": "profile.svg",
+  "canvas": {
+    "width": 1000,
+    "height": 460,
+    "radius": 15,
+    "background": "#0d1117",
+    "font_family": "ConsolasFallback,Consolas,monospace",
+    "font_size": 16,
+    "line_height": 20,
+  },
+  "layout": {
+    "left_x": 15,
+    "top_y": 50,
+  },
+  "colors": {
+    "background": "#0d1117",
+    "text": "#ecf2f8",
+    "comment": "#89929b",
+    "key": "#faa356",
+    "value": "#ecf2f8",
+    "logo": "#77bdfb",
+    "section_system": "#fa7970",
+    "section_tech": "#77bdfb",
+    "section_socials": "#7ce38b",
+  },
+  "lines": [
+    {
+      "spans": [
+        { "text": "                   -`                    ", "fill": "logo" },
+        { "text": "viv@vynride", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "                  .o+`                   ", "fill": "logo" },
+        { "text": "-----------", "fill": "comment" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "                 `ooo/                   ", "fill": "logo" },
+        { "text": "[system]", "fill": "section_system", "weight": "600" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "                `+oooo:                  ", "fill": "logo" },
+        { "text": "Name", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "..................................... ", "fill": "comment" },
+        { "text": "Vivian Demello", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "               `+oooooo:                 ", "fill": "logo" },
+        { "text": "Age", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        {
+          "text": "............................................ ",
+          "fill": "comment",
+        },
+        { "text": "20 years", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "               -+oooooo+:                ", "fill": "logo" },
+        { "text": "Role", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        {
+          "text": "........................................ ",
+          "fill": "comment",
+        },
+        { "text": "AI Engineer", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "             `/:-:++oooo+:               ", "fill": "logo" },
+        { "text": "OS", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": ".................................... ", "fill": "comment" },
+        { "text": "Arch Linux x86_64", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "            `/++++/+++++++:              ", "fill": "logo" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "           `/++++++++++++++:             ", "fill": "logo" },
+        { "text": "[tech stack]", "fill": "section_tech", "weight": "600" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "          `/+++ooooooooooooo/`           ", "fill": "logo" },
+        { "text": "Languages", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "....................... ", "fill": "comment" },
+        { "text": "Python, TypeScript, C++", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "         ./ooosssso++osssssso+`          ", "fill": "logo" },
+        { "text": "Frameworks", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "............................. ", "fill": "comment" },
+        { "text": "Next.js, FastAPI", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "        .oossssso-````/ossssss+`         ", "fill": "logo" },
+        { "text": "AI", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": ".................. ", "fill": "comment" },
+        { "text": "LLM systems, RAG, evals, automation", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "       -osssssso.      :ssssssso.        ", "fill": "logo" },
+        { "text": "DevOps", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "............... ", "fill": "comment" },
+        { "text": "Azure, Docker, CI/CD, Nginx, Redis", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "      :osssssss/        osssso+++.       ", "fill": "logo" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "     /ossssssss/        +ssssooo/-       ", "fill": "logo" },
+        { "text": "[socials]", "fill": "section_socials", "weight": "600" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "   `/ossssso+/:-        -:/+osssso+-     ", "fill": "logo" },
+        { "text": "Email", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "............................ ", "fill": "comment" },
+        { "text": "vynride [at] gmail.com", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": "  `+sso+:-`                 `.-/+oso:    ", "fill": "logo" },
+        { "text": "X/Twitter", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "................................. ", "fill": "comment" },
+        { "text": "x.com/vynride", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": " `++:.                           `-/+/   ", "fill": "logo" },
+        { "text": "GitHub", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": "............................... ", "fill": "comment" },
+        { "text": "github.com/vynride", "fill": "value" },
+      ],
+    },
+    {
+      "spans": [
+        { "text": " .`                                 `/   ", "fill": "logo" },
+        { "text": "LinkedIn", "fill": "key" },
+        { "text": ": ", "fill": "comment" },
+        { "text": ".................. ", "fill": "comment" },
+        { "text": "linkedin.com/in/viviandemello", "fill": "value" },
+      ],
+    },
+  ],
+}

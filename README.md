@@ -1,1 +1,1 @@
-Hi!
+<img src="./profile.svg" alt="vynride profile" />
